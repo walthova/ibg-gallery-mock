@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IBG Collection - Home Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .grain::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0.03;
+      pointer-events: none;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+
+  <!-- Navbar -->
+  <nav class="border-b bg-white/95 backdrop-blur">
+    <div class="container mx-auto px-4">
+      <div class="flex h-16 items-center justify-between">
+        <div class="flex items-center gap-3 text-lg font-semibold">
+          <div class="flex items-center gap-3 opacity-40">
+            <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+          </div>
+          <span>IBG Collection</span>
+        </div>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Relics</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">About</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Galleries</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Press</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Book a Viewing</a>
+          <button class="bg-neutral-900 text-white px-4 py-2 rounded-sm text-sm font-medium hover:bg-neutral-800">
+            Inquire
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="grain relative flex min-h-[80vh] items-center justify-center overflow-hidden bg-gradient-to-br from-stone-200 via-neutral-100 to-stone-100">
+    <div class="absolute inset-0 flex items-center justify-center opacity-5">
+      <svg width="800" height="800" viewBox="0 0 200 200">
+        <polygon points="100,40 160,140 40,140" fill="currentColor" />
+        <circle cx="100" cy="100" r="50" fill="none" stroke="currentColor" stroke-width="2" />
+        <rect x="60" y="60" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2" />
+      </svg>
+    </div>
+    <div class="relative z-10 text-center">
+      <div class="flex items-center justify-center gap-3 mb-6 opacity-60">
+        <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+        <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+        <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight">IBG Collection</h1>
+      <p class="mt-4 text-lg md:text-xl text-neutral-600">Fashion preserved as future history.</p>
+    </div>
+  </div>
+
+  <!-- Manifesto -->
+  <section class="border-b py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="mx-auto max-w-3xl text-center">
+        <div class="flex items-center justify-center gap-3 mb-8 opacity-40">
+          <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+          <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+          <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+        </div>
+        <p class="text-2xl md:text-3xl leading-relaxed tracking-tight">
+          Optic Relics are framed garments, treated as artifacts.
+          <br/><br/>
+          Clothing carries memory, identity, and cultural weight.
+          <br/><br/>
+          We preserve fashion as future history.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Relics -->
+  <section class="py-24">
+    <div class="container mx-auto px-4">
+      <div class="mb-12 text-center">
+        <div class="flex items-center justify-center gap-3 mb-4 opacity-40">
+          <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+          <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+          <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+        </div>
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight">Featured Relics</h2>
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Relic 1 -->
+        <div class="group cursor-pointer">
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-stone-300 via-stone-200 to-stone-100 mb-4 overflow-hidden">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <polygon points="50,20 80,70 20,70" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+            <div class="absolute left-3 top-3 bg-neutral-900 text-white px-2 py-1 text-xs font-medium">Featured</div>
+          </div>
+          <h3 class="text-xl font-semibold group-hover:underline">Threshold of Light</h3>
+          <p class="mt-1 text-sm text-neutral-600">Clothing as artifact. Memory held in thread and grain.</p>
+          <div class="mt-3 flex items-center gap-3 text-sm">
+            <span class="font-medium">Collector</span>
+            <span class="text-neutral-400">•</span>
+            <span>Available</span>
+          </div>
+        </div>
+
+        <!-- Relic 2 -->
+        <div class="group cursor-pointer">
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-neutral-400 via-neutral-300 to-stone-200 mb-4">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="25" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+            <div class="absolute left-3 top-3 bg-neutral-900 text-white px-2 py-1 text-xs font-medium">Featured</div>
+          </div>
+          <h3 class="text-xl font-semibold group-hover:underline">Geometry of Motion</h3>
+          <p class="mt-1 text-sm text-neutral-600">Form follows motion. Pattern holds time.</p>
+          <div class="mt-3 flex items-center gap-3 text-sm">
+            <span class="font-medium">Collector</span>
+            <span class="text-neutral-400">•</span>
+            <span class="text-neutral-600">On Hold</span>
+          </div>
+        </div>
+
+        <!-- Relic 3 -->
+        <div class="group cursor-pointer">
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-stone-400 via-neutral-300 to-stone-200 mb-4">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <rect x="25" y="25" width="50" height="50" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+            <div class="absolute left-3 top-3 bg-neutral-900 text-white px-2 py-1 text-xs font-medium">Featured</div>
+          </div>
+          <h3 class="text-xl font-semibold group-hover:underline">Stone and Shadow</h3>
+          <p class="mt-1 text-sm text-neutral-600">Utility as sculpture. Function transcends purpose.</p>
+          <div class="mt-3 flex items-center gap-3 text-sm">
+            <span class="font-medium">Collector</span>
+            <span class="text-neutral-400">•</span>
+            <span>Available</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <button class="border border-neutral-900 px-8 py-3 rounded-sm font-medium hover:bg-neutral-900 hover:text-white transition">
+          View All Relics
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection Tiers -->
+  <section class="border-y bg-stone-50/30 py-24">
+    <div class="container mx-auto px-4">
+      <div class="mb-12 text-center">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight">The Collection</h2>
+      </div>
+
+      <div class="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+        <div class="rounded-sm border bg-white p-8">
+          <h3 class="mb-4 text-2xl font-semibold">Entry Tier</h3>
+          <p class="mb-4 text-neutral-600">
+            Accessible works for new collectors. Single garment pieces, smaller formats, and studies. Prices range from $950 to $1,500.
+          </p>
+          <ul class="space-y-2 text-sm">
+            <li>• Standard framing and glass</li>
+            <li>• Certificate of authenticity</li>
+            <li>• Installation guidelines</li>
+          </ul>
+        </div>
+
+        <div class="rounded-sm border bg-white p-8">
+          <h3 class="mb-4 text-2xl font-semibold">Collector Tier</h3>
+          <p class="mb-4 text-neutral-600">
+            Museum-quality works for serious collectors. Complex compositions, premium materials, and larger formats. Pricing upon inquiry.
+          </p>
+          <ul class="space-y-2 text-sm">
+            <li>• Museum-grade framing and glass</li>
+            <li>• Provenance documentation</li>
+            <li>• White glove installation available</li>
+            <li>• Registry inclusion</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTAs -->
+  <section class="py-24">
+    <div class="container mx-auto px-4">
+      <div class="mx-auto max-w-4xl grid gap-8 md:grid-cols-2">
+        <div class="rounded-sm border p-8 text-center">
+          <h3 class="mb-4 text-2xl font-semibold">Inquire About a Work</h3>
+          <p class="mb-6 text-neutral-600">Connect with us regarding pricing, availability, or commissions.</p>
+          <button class="w-full bg-neutral-900 text-white px-8 py-3 rounded-sm font-medium hover:bg-neutral-800">
+            Submit Inquiry
+          </button>
+        </div>
+
+        <div class="rounded-sm border p-8 text-center">
+          <h3 class="mb-4 text-2xl font-semibold">Book a Viewing</h3>
+          <p class="mb-6 text-neutral-600">Schedule a private viewing in Los Angeles or request a virtual tour.</p>
+          <button class="w-full border border-neutral-900 px-8 py-3 rounded-sm font-medium hover:bg-neutral-900 hover:text-white transition">
+            Request Viewing
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist -->
+  <section class="border-t bg-stone-50/30 py-24">
+    <div class="container mx-auto px-4">
+      <div class="mx-auto max-w-md">
+        <div class="text-center">
+          <div class="flex items-center justify-center gap-3 mb-4 opacity-40">
+            <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+          </div>
+          <h2 class="mb-4 text-2xl font-semibold">Join the List</h2>
+          <p class="mb-8 text-neutral-600">
+            Receive updates on new releases, exhibitions, and partnership opportunities.
+          </p>
+        </div>
+        <div class="space-y-4">
+          <input type="email" placeholder="your@email.com" class="w-full border rounded-sm px-3 py-2" />
+          <button class="w-full bg-neutral-900 text-white px-4 py-2 rounded-sm font-medium hover:bg-neutral-800">
+            Join the List
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white">
+    <div class="container mx-auto px-4 py-12">
+      <div class="grid gap-8 md:grid-cols-3">
+        <div>
+          <div class="flex items-center gap-3 mb-4 opacity-40">
+            <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+          </div>
+          <p class="text-sm font-semibold">IBG Collection</p>
+          <p class="mt-2 text-sm text-neutral-600">Fashion preserved as future history.</p>
+        </div>
+
+        <div>
+          <h3 class="mb-4 text-sm font-semibold">Navigate</h3>
+          <ul class="space-y-2 text-sm text-neutral-600">
+            <li><a href="#" class="hover:text-neutral-900">Optic Relics</a></li>
+            <li><a href="#" class="hover:text-neutral-900">About</a></li>
+            <li><a href="#" class="hover:text-neutral-900">Gallery Partnerships</a></li>
+            <li><a href="#" class="hover:text-neutral-900">Press Kit</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4 text-sm font-semibold">Connect</h3>
+          <p class="text-sm text-neutral-600">Los Angeles, CA</p>
+          <p class="mt-2 text-sm text-neutral-600">contact@ibg-collection.com</p>
+          <div class="mt-4 space-y-2 text-sm text-neutral-600">
+            <a href="#" class="block hover:text-neutral-900">Privacy Policy</a>
+            <a href="#" class="block hover:text-neutral-900">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t pt-8 text-center text-sm text-neutral-600">
+        <p>&copy; 2025 IBG Collection. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

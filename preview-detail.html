@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threshold of Light - IBG Collection Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+
+  <!-- Navbar -->
+  <nav class="border-b bg-white/95 backdrop-blur">
+    <div class="container mx-auto px-4">
+      <div class="flex h-16 items-center justify-between">
+        <div class="flex items-center gap-3 text-lg font-semibold">
+          <div class="flex items-center gap-3 opacity-40">
+            <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+            <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+          </div>
+          <span>IBG Collection</span>
+        </div>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Relics</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">About</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Galleries</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Press</a>
+          <a href="#" class="text-sm font-medium hover:text-neutral-600">Book a Viewing</a>
+          <button class="bg-neutral-900 text-white px-4 py-2 rounded-sm text-sm font-medium">Inquire</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="container mx-auto px-4 py-8">
+    <div class="text-sm text-neutral-600">
+      <a href="#" class="hover:text-neutral-900">Relics</a>
+      <span class="mx-2">/</span>
+      <span>Threshold of Light</span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container mx-auto px-4 pb-12">
+    <div class="grid gap-12 lg:grid-cols-2">
+
+      <!-- Gallery -->
+      <div class="space-y-4">
+        <!-- Main Image -->
+        <div class="relative aspect-[3/4] bg-gradient-to-br from-stone-300 via-stone-200 to-stone-100 cursor-zoom-in">
+          <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+            <polygon points="50,20 80,70 20,70" fill="currentColor" class="text-neutral-900 opacity-10"/>
+          </svg>
+        </div>
+
+        <!-- Thumbnails -->
+        <div class="grid grid-cols-3 gap-3">
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-stone-300 via-stone-200 to-stone-100 ring-2 ring-neutral-900">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <polygon points="50,20 80,70 20,70" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+          </div>
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-neutral-400 via-stone-300 to-stone-200 opacity-60 cursor-pointer hover:opacity-100">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="25" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+          </div>
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-stone-200 via-stone-300 to-neutral-400 opacity-60 cursor-pointer hover:opacity-100">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <rect x="25" y="25" width="50" height="50" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Details -->
+      <div>
+        <div class="flex items-center gap-3 mb-4 opacity-40">
+          <svg width="6" height="6" viewBox="0 0 10 10"><path d="M5 1 L9 9 L1 9 Z" fill="currentColor"/></svg>
+          <svg width="6" height="6" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg>
+          <svg width="6" height="6" viewBox="0 0 10 10"><rect x="1" y="1" width="8" height="8" fill="currentColor"/></svg>
+        </div>
+
+        <h1 class="text-4xl font-bold tracking-tight">Threshold of Light</h1>
+
+        <!-- Availability Badge -->
+        <div class="mt-4">
+          <span class="inline-block rounded-sm bg-neutral-900 text-white px-3 py-1 text-sm font-medium">
+            Available
+          </span>
+        </div>
+
+        <!-- Relic Statement -->
+        <p class="mt-6 text-xl italic leading-relaxed">
+          Clothing as artifact. Memory held in thread and grain.
+        </p>
+
+        <!-- Specs -->
+        <div class="mt-8 space-y-4 border-y py-6">
+          <div class="grid grid-cols-3 gap-4 text-sm">
+            <div class="font-medium">Tier</div>
+            <div class="col-span-2 text-neutral-600">Collector</div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 text-sm">
+            <div class="font-medium">Dimensions</div>
+            <div class="col-span-2 text-neutral-600">36" × 48" × 2.5"</div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 text-sm">
+            <div class="font-medium">Materials</div>
+            <div class="col-span-2 text-neutral-600">Vintage denim, museum glass, white oak frame, archival mount</div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 text-sm">
+            <div class="font-medium">Year</div>
+            <div class="col-span-2 text-neutral-600">2023</div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 text-sm">
+            <div class="font-medium">Price</div>
+            <div class="col-span-2 text-neutral-600">Upon inquiry</div>
+          </div>
+        </div>
+
+        <!-- Story -->
+        <div class="mt-8">
+          <h2 class="mb-3 text-sm font-semibold uppercase tracking-wider">Story</h2>
+          <p class="leading-relaxed text-neutral-600">
+            This piece originated from a collection discovered in Little Rock, Arkansas. The jacket was worn during a pivotal cultural moment, now frozen in time. Each frayed edge and faded patch tells a story of movement, community, and transformation. Presented as a relic, it invites contemplation on the objects we carry and the histories they preserve.
+          </p>
+        </div>
+
+        <!-- Tags -->
+        <div class="mt-8">
+          <h2 class="mb-3 text-sm font-semibold uppercase tracking-wider">Tags</h2>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-sm border px-3 py-1 text-xs font-medium">light</span>
+            <span class="rounded-sm border px-3 py-1 text-xs font-medium">threshold</span>
+            <span class="rounded-sm border px-3 py-1 text-xs font-medium">archive</span>
+            <span class="rounded-sm border px-3 py-1 text-xs font-medium">unity</span>
+          </div>
+        </div>
+
+        <!-- Provenance -->
+        <div class="mt-8 rounded-sm border p-6 bg-stone-50">
+          <h2 class="mb-3 text-sm font-semibold uppercase tracking-wider">Provenance</h2>
+          <p class="text-sm text-neutral-600">
+            Exhibition history and registry information available upon inquiry.
+          </p>
+        </div>
+
+        <!-- CTAs -->
+        <div class="mt-8 space-y-3">
+          <button class="w-full bg-neutral-900 text-white px-8 py-3 rounded-sm font-medium text-base hover:bg-neutral-800">
+            Inquire About This Relic
+          </button>
+          <button class="w-full border border-neutral-900 px-8 py-3 rounded-sm font-medium text-base hover:bg-neutral-900 hover:text-white transition">
+            Book a Viewing
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Relics -->
+    <div class="mt-24">
+      <h2 class="mb-8 text-2xl font-bold">Related Relics</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Related 1 -->
+        <div class="group cursor-pointer">
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-neutral-400 via-neutral-300 to-stone-200 mb-4">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="25" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold group-hover:underline">Geometry of Motion</h3>
+          <p class="mt-1 text-sm text-neutral-600">Form follows motion. Pattern holds time.</p>
+        </div>
+
+        <!-- Related 2 -->
+        <div class="group cursor-pointer">
+          <div class="relative aspect-[3/4] bg-gradient-to-br from-stone-400 via-neutral-300 to-stone-200 mb-4">
+            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100">
+              <rect x="25" y="25" width="50" height="50" fill="currentColor" class="text-neutral-900 opacity-10"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold group-hover:underline">Stone and Shadow</h3>
+          <p class="mt-1 text-sm text-neutral-600">Utility as sculpture. Function transcends purpose.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white mt-24">
+    <div class="container mx-auto px-4 py-12">
+      <div class="text-center text-sm text-neutral-600">
+        <p>&copy; 2025 IBG Collection. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
